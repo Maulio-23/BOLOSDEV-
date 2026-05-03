@@ -1,0 +1,1486 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bolos Caseiros – 20 Receitas Irresistíveis</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --laranja:     #E8630A;
+  --laranja-cl:  #F4843A;
+  --laranja-pale:#FDE8D8;
+  --bege:        #FDF5EC;
+  --bege-mid:    #F5E6D3;
+  --bege-dark:   #E8D5BC;
+  --marrom:      #7B4A2D;
+  --marrom-cl:   #A0683A;
+  --texto:       #3D2410;
+  --texto-cl:    #6B4226;
+  --branco:      #FFFAF5;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Lato', sans-serif;
+  background: var(--bege);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+/* ── HEADER ── */
+header {
+  background: var(--marrom);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 20px rgba(61,36,16,.35);
+}
+
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: .8rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  color: var(--laranja-pale);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.logo span { color: var(--laranja-cl); }
+
+/* hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: .3rem;
+}
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--laranja-pale);
+  border-radius: 2px;
+  transition: transform .3s, opacity .3s;
+}
+.hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity: 0; }
+.hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+nav { display: flex; align-items: center; }
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem;
+}
+
+nav a {
+  color: var(--bege-dark);
+  text-decoration: none;
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  padding: .35rem .65rem;
+  border-radius: 6px;
+  transition: background .2s, color .2s;
+  white-space: nowrap;
+}
+
+nav a:hover {
+  background: rgba(248,132,58,.25);
+  color: #fff;
+}
+
+/* ── HERO ── */
+.hero {
+  background: linear-gradient(135deg, var(--marrom) 0%, #A0683A 60%, var(--laranja) 100%);
+  padding: 5rem 1.5rem 4rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '🎂';
+  position: absolute;
+  font-size: 18rem;
+  opacity: .05;
+  top: -2rem;
+  right: -3rem;
+  pointer-events: none;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.4rem, 7vw, 5rem);
+  color: var(--branco);
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.hero h1 em {
+  color: var(--laranja-cl);
+  font-style: italic;
+}
+
+.hero p {
+  color: var(--bege-dark);
+  font-size: 1.1rem;
+  max-width: 560px;
+  margin: 0 auto 2rem;
+  line-height: 1.7;
+}
+
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  color: var(--laranja-cl);
+  display: block;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: .8rem;
+  color: var(--bege-dark);
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
+
+/* ── INDEX GRID ── */
+.index-section {
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+
+.section-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.9rem;
+  color: var(--marrom);
+  margin-bottom: 1.5rem;
+  padding-bottom: .6rem;
+  border-bottom: 3px solid var(--laranja-pale);
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+}
+
+.index-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: .8rem;
+}
+
+.index-card {
+  background: var(--branco);
+  border: 1.5px solid var(--bege-dark);
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+  box-shadow: 0 2px 8px rgba(61,36,16,.06);
+}
+
+.index-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(232,99,10,.18);
+  border-color: var(--laranja);
+}
+
+.index-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  color: var(--laranja);
+  font-weight: 900;
+  min-width: 2rem;
+  line-height: 1;
+}
+
+.index-name {
+  font-weight: 700;
+  font-size: .9rem;
+  color: var(--marrom);
+  line-height: 1.3;
+}
+
+/* ── RECIPE CARD ── */
+.recipes-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.recipe-card {
+  background: var(--branco);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 30px rgba(61,36,16,.1);
+  border: 1px solid var(--bege-dark);
+  scroll-margin-top: 80px;
+}
+
+.recipe-header {
+  background: linear-gradient(135deg, var(--marrom) 0%, var(--marrom-cl) 100%);
+  padding: 1.8rem 2rem 1.4rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.recipe-num-badge {
+  background: var(--laranja);
+  color: #fff;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  font-weight: 900;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,.3);
+}
+
+.recipe-title-block { flex: 1; }
+
+.recipe-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  color: var(--branco);
+  line-height: 1.2;
+  margin-bottom: .4rem;
+}
+
+.recipe-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: .7rem;
+}
+
+.meta-tag {
+  background: rgba(255,255,255,.12);
+  color: var(--laranja-pale);
+  font-size: .78rem;
+  font-weight: 700;
+  padding: .25rem .7rem;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  gap: .3rem;
+}
+
+.recipe-body {
+  padding: 1.8rem 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* ingredients */
+.ing-title, .prep-title, .info-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  color: var(--marrom);
+  margin-bottom: .8rem;
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+}
+
+.ing-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: .45rem;
+}
+
+.ing-list li {
+  font-size: .92rem;
+  padding: .4rem .6rem;
+  background: var(--laranja-pale);
+  border-radius: 8px;
+  border-left: 3px solid var(--laranja);
+  color: var(--texto);
+  line-height: 1.4;
+}
+
+/* steps */
+.steps-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: .9rem;
+}
+
+.step {
+  display: flex;
+  gap: .9rem;
+  align-items: flex-start;
+}
+
+.step-num {
+  background: var(--laranja);
+  color: #fff;
+  font-weight: 700;
+  font-size: .85rem;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: .1rem;
+}
+
+.step-text {
+  font-size: .93rem;
+  color: var(--texto-cl);
+  line-height: 1.6;
+}
+
+/* info bar */
+.info-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--bege-dark);
+  border-top: 1px solid var(--bege-dark);
+}
+
+.info-item {
+  background: var(--bege);
+  padding: 1rem;
+  text-align: center;
+}
+
+.info-val {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  color: var(--laranja);
+  display: block;
+  line-height: 1.1;
+}
+
+.info-label {
+  font-size: .72rem;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--texto-cl);
+  margin-top: .2rem;
+}
+
+/* ── FOOTER ── */
+footer {
+  background: var(--marrom);
+  color: var(--bege-dark);
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+}
+
+footer p { font-size: .85rem; opacity: .7; margin-top: .4rem; }
+
+/* ── BACK TO TOP ── */
+.back-top {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  background: var(--laranja);
+  color: #fff;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 16px rgba(232,99,10,.4);
+  transition: transform .2s;
+  z-index: 50;
+}
+
+.back-top:hover { transform: translateY(-3px); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 700px) {
+  .recipe-body {
+    grid-template-columns: 1fr;
+    padding: 1.4rem 1.2rem;
+  }
+  .recipe-header { padding: 1.4rem 1.2rem; }
+  .hamburger { display: flex; }
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--marrom);
+    padding: 1rem;
+    border-top: 1px solid rgba(255,255,255,.1);
+  }
+  nav.open { display: flex; }
+  nav ul { flex-direction: column; gap: .3rem; width: 100%; }
+  nav a { display: block; padding: .6rem .8rem; font-size: .9rem; }
+  .info-bar { grid-template-columns: repeat(3, 1fr); }
+  .info-val { font-size: 1.1rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="topo">
+  <div class="header-inner">
+    <a href="#topo" class="logo">🎂 Bolos <span>Caseiros</span></a>
+    <button class="hamburger" id="hbtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav">
+      <ul>
+        <li><a href="#receitas">Receitas</a></li>
+        <li><a href="#r1">Fubá</a></li>
+        <li><a href="#r2">Cenoura</a></li>
+        <li><a href="#r3">Chocolate</a></li>
+        <li><a href="#r4">Laranja</a></li>
+        <li><a href="#r5">Limão</a></li>
+        <li><a href="#r6">Banana</a></li>
+        <li><a href="#r7">Milho</a></li>
+        <li><a href="#r8">Formigueiro</a></li>
+        <li><a href="#r9">Amendoim</a></li>
+        <li><a href="#r10">Mel</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>20 Receitas de<br><em>Bolos Caseiros</em></h1>
+  <p>Receitas fáceis, deliciosas e feitas do zero — sem massa pronta! Para comer em família ou vender e lucrar muito.</p>
+  <div class="hero-stats">
+    <div class="stat"><span class="stat-num">20</span><span class="stat-label">Receitas</span></div>
+    <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Caseiro</span></div>
+    <div class="stat"><span class="stat-num">R$</span><span class="stat-label">Preço sugerido</span></div>
+  </div>
+</section>
+
+<!-- INDEX -->
+<section class="index-section" id="receitas">
+  <h2 class="section-heading">📋 Índice de Receitas</h2>
+  <div class="index-grid">
+    <a href="#r1" class="index-card"><span class="index-num">01</span><span class="index-name">Bolo de Fubá Cremoso</span></a>
+    <a href="#r2" class="index-card"><span class="index-num">02</span><span class="index-name">Bolo de Cenoura com Cobertura</span></a>
+    <a href="#r3" class="index-card"><span class="index-num">03</span><span class="index-name">Bolo de Chocolate Úmido</span></a>
+    <a href="#r4" class="index-card"><span class="index-num">04</span><span class="index-name">Bolo de Laranja com Calda</span></a>
+    <a href="#r5" class="index-card"><span class="index-num">05</span><span class="index-name">Bolo de Limão Gelado</span></a>
+    <a href="#r6" class="index-card"><span class="index-num">06</span><span class="index-name">Bolo de Banana Caramelizada</span></a>
+    <a href="#r7" class="index-card"><span class="index-num">07</span><span class="index-name">Bolo de Milho Verde</span></a>
+    <a href="#r8" class="index-card"><span class="index-num">08</span><span class="index-name">Bolo Formigueiro</span></a>
+    <a href="#r9" class="index-card"><span class="index-num">09</span><span class="index-name">Bolo de Amendoim</span></a>
+    <a href="#r10" class="index-card"><span class="index-num">10</span><span class="index-name">Bolo de Mel com Gengibre</span></a>
+    <a href="#r11" class="index-card"><span class="index-num">11</span><span class="index-name">Bolo de Coco Cremoso</span></a>
+    <a href="#r12" class="index-card"><span class="index-num">12</span><span class="index-name">Bolo de Mandioca</span></a>
+    <a href="#r13" class="index-card"><span class="index-num">13</span><span class="index-name">Bolo Xadrez Bicolor</span></a>
+    <a href="#r14" class="index-card"><span class="index-num">14</span><span class="index-name">Bolo de Abacaxi com Creme</span></a>
+    <a href="#r15" class="index-card"><span class="index-num">15</span><span class="index-name">Bolo de Maçã com Canela</span></a>
+    <a href="#r16" class="index-card"><span class="index-num">16</span><span class="index-name">Bolo de Iogurte Fofo</span></a>
+    <a href="#r17" class="index-card"><span class="index-num">17</span><span class="index-name">Bolo Prestígio (Coco e Chocolate)</span></a>
+    <a href="#r18" class="index-card"><span class="index-num">18</span><span class="index-name">Bolo de Pamonha</span></a>
+    <a href="#r19" class="index-card"><span class="index-num">19</span><span class="index-name">Bolo de Canjica</span></a>
+    <a href="#r20" class="index-card"><span class="index-num">20</span><span class="index-name">Bolo Vulcão de Doce de Leite</span></a>
+  </div>
+</section>
+
+<!-- RECIPES -->
+<div class="recipes-wrapper">
+
+<!-- ═══════════ R1 – FUBÁ ═══════════ -->
+<article class="recipe-card" id="r1">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">01</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo de Fubá Cremoso</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 55 min</span>
+        <span class="meta-tag">🍽 12 fatias</span>
+        <span class="meta-tag">💰 R$ 28,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>2 xícaras (chá) de fubá</li>
+        <li>1 xícara (chá) de farinha de trigo</li>
+        <li>2 xícaras (chá) de açúcar</li>
+        <li>1 colher (sopa) de fermento em pó</li>
+        <li>3 ovos</li>
+        <li>1 xícara (chá) de óleo</li>
+        <li>2 xícaras (chá) de leite integral</li>
+        <li>1 colher (chá) de erva-doce (opcional)</li>
+        <li>Pitada de sal</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Pré-aqueça o forno a 180 °C. Unte e enfarinhe uma forma redonda de 22 cm.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">No liquidificador, bata os ovos, o óleo e o leite por 2 minutos até ficar homogêneo.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Adicione o açúcar e bata mais 1 minuto.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Acrescente o fubá, a farinha e o sal. Bata até incorporar bem, cerca de 2 minutos.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Desligue o liquidificador, adicione o fermento e misture com uma colher delicadamente.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Despeje a massa na forma e asse por 40–45 minutos. Teste com o palito — se sair limpo, está pronto.</span></li>
+        <li class="step"><span class="step-num">7</span><span class="step-text">Deixe esfriar 10 minutos antes de desenformar.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">55 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">12 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 28</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R2 – CENOURA ═══════════ -->
+<article class="recipe-card" id="r2">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">02</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo de Cenoura com Cobertura de Chocolate</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 60 min</span>
+        <span class="meta-tag">🍽 16 fatias</span>
+        <span class="meta-tag">💰 R$ 35,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>3 cenouras médias (300 g) descascadas</li>
+        <li>3 ovos</li>
+        <li>1 xícara (chá) de óleo</li>
+        <li>2 xícaras (chá) de açúcar</li>
+        <li>2 xícaras (chá) de farinha de trigo</li>
+        <li>1 colher (sopa) de fermento em pó</li>
+        <li><strong>Cobertura:</strong> 4 col. sopa de chocolate em pó, 4 col. sopa de açúcar, 1 col. sopa de manteiga, 1/2 xícara de leite</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Pré-aqueça o forno a 180 °C. Unte e enfarinhe forma redonda de 24 cm.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Bata no liquidificador as cenouras cortadas, os ovos e o óleo até obter creme liso.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Transfira para tigela e acrescente o açúcar, misturando bem com fouet.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Peneire a farinha sobre a mistura e incorpore aos poucos. Por último, adicione o fermento.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Asse por 40–45 minutos. Espete palito no centro — deve sair seco.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text"><strong>Cobertura:</strong> Leve todos os ingredientes ao fogo médio, mexendo sempre até engrossar. Despeje quente sobre o bolo.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">60 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">16 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 35</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R3 – CHOCOLATE ═══════════ -->
+<article class="recipe-card" id="r3">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">03</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo de Chocolate Úmido</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 65 min</span>
+        <span class="meta-tag">🍽 14 fatias</span>
+        <span class="meta-tag">💰 R$ 40,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>2 xícaras (chá) de farinha de trigo</li>
+        <li>2 xícaras (chá) de açúcar</li>
+        <li>3/4 xícara de chocolate em pó 50% cacau</li>
+        <li>1 colher (chá) de bicarbonato de sódio</li>
+        <li>1 colher (sopa) de fermento em pó</li>
+        <li>3 ovos</li>
+        <li>1 xícara (chá) de leite</li>
+        <li>1 xícara (chá) de óleo</li>
+        <li>1 xícara (chá) de água quente</li>
+        <li>Pitada de sal</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Pré-aqueça o forno a 180 °C. Unte forma com furo de 25 cm com manteiga e chocolate em pó.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Misture os secos: farinha, açúcar, chocolate, bicarbonato, fermento e sal.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">À parte, bata os ovos com o óleo e o leite. Junte aos secos e mexa bem.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Adicione a água quente aos poucos, mexendo — a massa ficará bem líquida. Isso é normal.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Despeje na forma e asse por 45–50 minutos.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Desenforme morno e sirva com ganache ou açúcar de confeiteiro.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">65 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">14 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 40</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R4 – LARANJA ═══════════ -->
+<article class="recipe-card" id="r4">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">04</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo de Laranja com Calda</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 55 min</span>
+        <span class="meta-tag">🍽 12 fatias</span>
+        <span class="meta-tag">💰 R$ 28,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>3 ovos</li>
+        <li>1 xícara (chá) de suco de laranja natural</li>
+        <li>Raspas de 1 laranja</li>
+        <li>1/2 xícara (chá) de óleo</li>
+        <li>2 xícaras (chá) de farinha de trigo</li>
+        <li>1 e 1/2 xícara (chá) de açúcar</li>
+        <li>1 colher (sopa) de fermento em pó</li>
+        <li><strong>Calda:</strong> suco de 1 laranja + 3 col. sopa de açúcar</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Pré-aqueça o forno a 180 °C. Unte e enfarinhe uma forma redonda de 22 cm.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Bata os ovos com o açúcar na batedeira por 5 minutos até clarear e dobrar de volume.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Adicione o óleo, o suco e as raspas. Bata mais 1 minuto.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Incorpore a farinha peneirada aos poucos com espátula. Adicione o fermento por último.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Asse por 40 minutos. Enquanto isso, ferva o suco com açúcar por 3 min para a calda.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Desenforme o bolo quente e regue com a calda imediatamente.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">55 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">12 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 28</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R5 – LIMÃO ═══════════ -->
+<article class="recipe-card" id="r5">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">05</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo de Limão Gelado</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 60 min</span>
+        <span class="meta-tag">🍽 14 fatias</span>
+        <span class="meta-tag">💰 R$ 32,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>3 ovos</li>
+        <li>1 xícara (chá) de açúcar</li>
+        <li>1/2 xícara (chá) de óleo</li>
+        <li>Suco e raspas de 2 limões-taiti</li>
+        <li>1/2 xícara (chá) de leite</li>
+        <li>2 xícaras (chá) de farinha de trigo</li>
+        <li>1 colher (sopa) de fermento</li>
+        <li><strong>Glacê:</strong> 1 xícara açúcar de confeiteiro + 3 col. sopa suco de limão</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Pré-aqueça o forno a 180 °C. Unte forma de bolo inglês (24 cm).</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Bata na batedeira ovos e açúcar por 4 min. Acrescente o óleo e bata mais 1 min.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Adicione o suco, as raspas e o leite. Misture com espátula.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Incorpore a farinha peneirada e por último o fermento.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Asse por 40–45 minutos. Deixe esfriar completamente.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Misture o açúcar de confeiteiro com o suco de limão até obter glacê liso e despeje sobre o bolo frio.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">60 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">14 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 32</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R6 – BANANA ═══════════ -->
+<article class="recipe-card" id="r6">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">06</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo de Banana Caramelizada</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 65 min</span>
+        <span class="meta-tag">🍽 14 fatias</span>
+        <span class="meta-tag">💰 R$ 35,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>4 bananas-nanicas maduras</li>
+        <li>3 ovos</li>
+        <li>1/2 xícara (chá) de manteiga derretida</li>
+        <li>1 xícara (chá) de açúcar mascavo</li>
+        <li>1/2 xícara (chá) de açúcar branco</li>
+        <li>2 xícaras (chá) de farinha de trigo</li>
+        <li>1 colher (sopa) de fermento</li>
+        <li>1 colher (chá) de canela em pó</li>
+        <li><strong>Caramelo:</strong> 1/2 xíc açúcar + 2 col. sopa manteiga + 2 bananas</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Prepare o caramelo: derreta o açúcar até dourar, junte a manteiga e acrescente as bananas cortadas em rodelas. Reserve.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Pré-aqueça o forno a 180 °C. Forre o fundo de uma forma redonda 22 cm com o caramelo e as bananas.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Amasse as 4 bananas com garfo. Misture com ovos, manteiga e os dois tipos de açúcar até homogêneo.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Adicione a farinha, a canela e o fermento. Misture até incorporar sem bater demais.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Despeje a massa sobre o caramelo na forma. Asse por 45–50 minutos.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Deixe esfriar 5 min e vire imediatamente no prato de servir.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">65 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">14 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 35</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R7 – MILHO ═══════════ -->
+<article class="recipe-card" id="r7">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">07</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo de Milho Verde</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 55 min</span>
+        <span class="meta-tag">🍽 12 fatias</span>
+        <span class="meta-tag">💰 R$ 28,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>2 latas de milho verde escorrido (400 g total)</li>
+        <li>3 ovos</li>
+        <li>1 xícara (chá) de óleo</li>
+        <li>1 e 1/2 xícara (chá) de açúcar</li>
+        <li>1 e 1/2 xícara (chá) de fubá</li>
+        <li>1/2 xícara (chá) de farinha de trigo</li>
+        <li>1 colher (sopa) de fermento em pó</li>
+        <li>100 g de coco ralado seco (opcional)</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Pré-aqueça o forno a 180 °C. Unte e enfarinhe forma de 22 cm.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Bata no liquidificador o milho, os ovos e o óleo por 3 minutos até triturar bem os grãos.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Adicione o açúcar e bata mais 1 minuto.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Transfira para tigela. Misture o fubá, a farinha e o coco com espátula.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Adicione o fermento e misture levemente. Despeje na forma.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Asse por 40–45 minutos. O bolo deve ficar dourado e o palito sair limpo.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">55 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">12 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 28</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R8 – FORMIGUEIRO ═══════════ -->
+<article class="recipe-card" id="r8">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">08</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo Formigueiro</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 60 min</span>
+        <span class="meta-tag">🍽 16 fatias</span>
+        <span class="meta-tag">💰 R$ 32,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>3 ovos</li>
+        <li>1 xícara (chá) de manteiga em temperatura ambiente</li>
+        <li>1 e 1/2 xícara (chá) de açúcar</li>
+        <li>2 xícaras (chá) de farinha de trigo</li>
+        <li>1 xícara (chá) de leite</li>
+        <li>1 colher (sopa) de fermento em pó</li>
+        <li>5 colheres (sopa) de granulado de chocolate</li>
+        <li>1 colher (chá) de essência de baunilha</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Pré-aqueça o forno a 180 °C. Unte forma de furo de 24 cm com manteiga e granulado.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Bata na batedeira a manteiga com o açúcar até obter creme claro e fofo, cerca de 5 min.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Adicione os ovos um a um, batendo entre cada adição. Junte a baunilha.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Alternadamente, incorpore a farinha e o leite à massa, começando e terminando pela farinha.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Por último, adicione o fermento e o granulado. Misture delicadamente com espátula.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Asse por 40–45 minutos. Deixe esfriar completamente antes de desenformar.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">60 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">16 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 32</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R9 – AMENDOIM ═══════════ -->
+<article class="recipe-card" id="r9">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">09</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo de Amendoim</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 55 min</span>
+        <span class="meta-tag">🍽 12 fatias</span>
+        <span class="meta-tag">💰 R$ 30,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>3 ovos</li>
+        <li>1 xícara (chá) de óleo</li>
+        <li>1 e 1/2 xícara (chá) de açúcar</li>
+        <li>1 xícara (chá) de amendoim torrado sem pele triturado</li>
+        <li>1 xícara (chá) de leite</li>
+        <li>2 xícaras (chá) de farinha de trigo</li>
+        <li>1 colher (sopa) de fermento em pó</li>
+        <li>Amendoim inteiro para decorar</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Pré-aqueça o forno a 180 °C. Unte e enfarinhe forma redonda de 22 cm.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Triture o amendoim no processador até virar farinha grossa. Reserve.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Bata no liquidificador os ovos, o óleo e o leite por 2 minutos.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Acrescente o açúcar e bata mais 1 minuto. Despeje em tigela.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Incorpore a farinha, a farinha de amendoim e o fermento. Misture até ficar liso.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Despeje na forma, decore com amendoins inteiros e asse por 40–45 min.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">55 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">12 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 30</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R10 – MEL ═══════════ -->
+<article class="recipe-card" id="r10">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">10</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo de Mel com Gengibre</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 60 min</span>
+        <span class="meta-tag">🍽 12 fatias</span>
+        <span class="meta-tag">💰 R$ 35,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>3 ovos</li>
+        <li>1/2 xícara (chá) de manteiga</li>
+        <li>3/4 xícara (chá) de mel puro</li>
+        <li>1/2 xícara (chá) de açúcar mascavo</li>
+        <li>2 xícaras (chá) de farinha de trigo</li>
+        <li>1 colher (chá) de gengibre em pó</li>
+        <li>1 colher (chá) de canela em pó</li>
+        <li>1/2 xícara (chá) de leite</li>
+        <li>1 colher (sopa) de fermento em pó</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Pré-aqueça o forno a 175 °C. Unte e enfarinhe forma de bolo inglês.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Derreta a manteiga em fogo baixo. Retire e misture o mel e o açúcar mascavo. Deixe amornar.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Bata os ovos separadamente e junte à mistura de manteiga e mel.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Peneire a farinha com o gengibre e a canela. Incorpore à mistura alternando com o leite.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Adicione o fermento e misture levemente. Despeje na forma.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Asse por 45 min. Sirva com fio de mel por cima.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">60 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">12 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 35</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R11 – COCO ═══════════ -->
+<article class="recipe-card" id="r11">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">11</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo de Coco Cremoso</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 60 min</span>
+        <span class="meta-tag">🍽 16 fatias</span>
+        <span class="meta-tag">💰 R$ 38,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>3 ovos</li>
+        <li>1 xícara (chá) de leite de coco</li>
+        <li>1/2 xícara (chá) de leite integral</li>
+        <li>1/2 xícara (chá) de óleo</li>
+        <li>1 e 1/2 xícara (chá) de açúcar</li>
+        <li>2 xícaras (chá) de farinha de trigo</li>
+        <li>100 g de coco ralado úmido adoçado</li>
+        <li>1 colher (sopa) de fermento em pó</li>
+        <li><strong>Cobertura:</strong> 1 caixinha de creme de leite + 100 g coco ralado + 3 col. sopa açúcar</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Pré-aqueça o forno a 180 °C. Unte e enfarinhe forma redonda 24 cm.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Bata no liquidificador os ovos, o leite de coco, o leite, o óleo e o açúcar por 2 min.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Transfira para tigela, acrescente a farinha e o coco ralado. Misture com espátula.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Adicione o fermento e misture delicadamente. Despeje na forma.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Asse por 40–45 min. Enquanto isso, misture os ingredientes da cobertura e leve ao fogo baixo por 3 min.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Desenforme o bolo ainda quente e espalhe a cobertura. Salpique coco ralado extra.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">60 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">16 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 38</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R12 – MANDIOCA ═══════════ -->
+<article class="recipe-card" id="r12">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">12</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo de Mandioca</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 65 min</span>
+        <span class="meta-tag">🍽 12 fatias</span>
+        <span class="meta-tag">💰 R$ 28,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>500 g de mandioca (aipim) crua ralada</li>
+        <li>3 ovos</li>
+        <li>1 xícara (chá) de açúcar</li>
+        <li>100 g de manteiga derretida</li>
+        <li>1 xícara (chá) de leite de coco</li>
+        <li>100 g de queijo meia-cura ralado</li>
+        <li>100 g de coco ralado seco</li>
+        <li>1 colher (sopa) de fermento em pó</li>
+        <li>Pitada de sal</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Rale a mandioca crua no ralo fino e esprema bem para retirar o excesso de água. Reserve.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Pré-aqueça o forno a 180 °C. Unte e enfarinhe forma redonda de 22 cm.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Bata os ovos com o açúcar e a manteiga até ficar cremoso.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Adicione o leite de coco e misture bem.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Incorpore a mandioca ralada, o queijo, o coco e o sal. Mexa bem. Por último, o fermento.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Asse por 50–55 min até dourar. Desenforme frio.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">65 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">12 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 28</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R13 – XADREZ ═══════════ -->
+<article class="recipe-card" id="r13">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">13</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo Xadrez Bicolor</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 75 min</span>
+        <span class="meta-tag">🍽 16 fatias</span>
+        <span class="meta-tag">💰 R$ 45,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>4 ovos</li>
+        <li>1 xícara (chá) de manteiga</li>
+        <li>2 xícaras (chá) de açúcar</li>
+        <li>3 xícaras (chá) de farinha de trigo</li>
+        <li>1 xícara (chá) de leite</li>
+        <li>1 colher (sopa) de fermento</li>
+        <li>4 col. sopa de chocolate em pó (para metade da massa)</li>
+        <li>1 col. chá de baunilha (para a massa clara)</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Pré-aqueça o forno a 180 °C. Unte e enfarinhe duas formas redondas iguais de 22 cm.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Bata a manteiga com o açúcar. Adicione os ovos um a um. Incorpore farinha e leite alternados.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Divida a massa em duas partes iguais. Em uma, adicione o chocolate em pó; na outra, a baunilha.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Adicione metade do fermento em cada massa. Despeje em formas separadas. Asse 40 min.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Com cortadores redondos (3 tamanhos), recorte círculos concêntricos nos dois bolos já frios.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Monte intercalando os anéis: aro claro com aro escuro, criando o padrão xadrez. Cole com brigadeiro.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">75 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">16 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 45</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R14 – ABACAXI ═══════════ -->
+<article class="recipe-card" id="r14">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">14</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo de Abacaxi com Creme</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 70 min</span>
+        <span class="meta-tag">🍽 16 fatias</span>
+        <span class="meta-tag">💰 R$ 40,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>3 ovos</li>
+        <li>1 xícara (chá) de açúcar</li>
+        <li>1/2 xícara (chá) de manteiga</li>
+        <li>1/2 xícara (chá) de suco de abacaxi</li>
+        <li>1/2 xícara (chá) de leite</li>
+        <li>2 xícaras (chá) de farinha de trigo</li>
+        <li>1 colher (sopa) de fermento</li>
+        <li><strong>Recheio/cobertura:</strong> 1 abacaxi em cubos + 1/2 xíc açúcar + 1 lata creme de leite + 3 col. sopa amido de milho + 1 xíc leite</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Cozinhe o abacaxi com o açúcar em fogo médio até amolecer (15 min). Reserve.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Dissolva o amido no leite, junte ao creme de leite e leve ao fogo mexendo até engrossar. Reserve.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Pré-aqueça o forno a 180 °C. Bata na batedeira a manteiga, açúcar e ovos até clarear.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Adicione o suco de abacaxi e o leite. Incorpore a farinha peneirada e o fermento.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Asse em forma 24 cm por 40 min. Desenforme e deixe esfriar.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Corte o bolo ao meio, recheie com o creme e o abacaxi. Cubra a parte de cima com o restante.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">70 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">16 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 40</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R15 – MAÇÃ ═══════════ -->
+<article class="recipe-card" id="r15">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">15</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo de Maçã com Canela</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 65 min</span>
+        <span class="meta-tag">🍽 14 fatias</span>
+        <span class="meta-tag">💰 R$ 32,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>3 maçãs descascadas e picadas em cubos</li>
+        <li>3 ovos</li>
+        <li>1 xícara (chá) de açúcar</li>
+        <li>1/2 xícara (chá) de açúcar mascavo</li>
+        <li>1 xícara (chá) de óleo</li>
+        <li>2 xícaras (chá) de farinha de trigo</li>
+        <li>2 colheres (chá) de canela em pó</li>
+        <li>1/2 colher (chá) de noz-moscada</li>
+        <li>1 colher (sopa) de fermento em pó</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Pré-aqueça o forno a 180 °C. Unte e enfarinhe forma de 24 cm.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Tempere as maçãs com 1 col. chá de canela e 2 col. sopa de açúcar mascavo. Reserve.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Bata os ovos com os dois tipos de açúcar e o óleo até homogêneo.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Adicione a farinha, a canela restante e a noz-moscada. Misture com espátula.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Incorpore as maçãs temperadas à massa. Adicione o fermento e misture levemente.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Asse por 50 min. Sirva polvilhado com canela e açúcar de confeiteiro.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">65 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">14 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 32</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R16 – IOGURTE ═══════════ -->
+<article class="recipe-card" id="r16">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">16</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo de Iogurte Fofo</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 55 min</span>
+        <span class="meta-tag">🍽 12 fatias</span>
+        <span class="meta-tag">💰 R$ 25,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>1 pote (170 g) de iogurte natural integral</li>
+        <li>3 ovos</li>
+        <li>1 pote de açúcar (use o pote do iogurte como medida)</li>
+        <li>1 pote de óleo</li>
+        <li>2 potes de farinha de trigo</li>
+        <li>1 colher (sopa) de fermento em pó</li>
+        <li>Raspas de 1 limão ou laranja</li>
+        <li>1 colher (chá) de essência de baunilha</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Pré-aqueça o forno a 180 °C. Unte e enfarinhe forma de 22 cm.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Em tigela grande, bata os ovos com o açúcar até clarear levemente.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Adicione o iogurte, o óleo, as raspas e a baunilha. Misture bem.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Incorpore a farinha peneirada aos poucos, mexendo com espátula sem bater demais.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Adicione o fermento e misture delicadamente.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Asse por 40 min. A textura será extremamente fofa e levinha!</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">55 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">12 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 25</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R17 – PRESTÍGIO ═══════════ -->
+<article class="recipe-card" id="r17">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">17</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo Prestígio (Coco e Chocolate)</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 80 min</span>
+        <span class="meta-tag">🍽 16 fatias</span>
+        <span class="meta-tag">💰 R$ 50,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li><strong>Massa:</strong> 3 ovos, 1 xíc açúcar, 1/2 xíc óleo, 1 xíc leite, 1 e 1/2 xíc farinha, 1/2 xíc chocolate pó, 1 col. sopa fermento</li>
+        <li><strong>Recheio:</strong> 200 g coco ralado úmido, 1 lata leite condensado, 1 col. sopa manteiga</li>
+        <li><strong>Cobertura:</strong> 200 g chocolate meio amargo, 1 caixinha creme de leite</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text"><strong>Recheio:</strong> Misture o leite condensado, o coco e a manteiga em fogo médio, mexendo até soltar da panela. Reserve.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text"><strong>Massa:</strong> Bata tudo no liquidificador exceto o fermento. Adicione o fermento ao final com espátula.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Asse em forma 24 cm a 180 °C por 40 min. Deixe esfriar completamente.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Corte o bolo em dois discos. Espalhe o recheio de coco generosamente na camada do meio.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text"><strong>Ganache:</strong> Derreta o chocolate com o creme de leite em banho-maria. Deixe amornar.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Cubra todo o bolo com a ganache e decore com coco ralado e raspas de chocolate.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">80 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">16 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 50</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R18 – PAMONHA ═══════════ -->
+<article class="recipe-card" id="r18">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">18</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo de Pamonha</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 60 min</span>
+        <span class="meta-tag">🍽 12 fatias</span>
+        <span class="meta-tag">💰 R$ 30,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>2 latas de milho verde escorrido</li>
+        <li>1 lata de leite condensado</li>
+        <li>1 lata de creme de leite</li>
+        <li>1 xícara (chá) de leite de coco</li>
+        <li>3 ovos</li>
+        <li>1 xícara (chá) de fubá</li>
+        <li>1 colher (sopa) de fermento em pó</li>
+        <li>Pitada de sal</li>
+        <li>100 g de coco ralado para finalizar</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Pré-aqueça o forno a 180 °C. Unte e enfarinhe forma redonda de 24 cm.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Bata no liquidificador o milho, o leite condensado, o creme de leite, o leite de coco e os ovos por 3 min.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Acrescente o fubá e o sal. Bata mais 1 min até homogêneo.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Adicione o fermento com uma colher, misturando levemente sem bater.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Despeje na forma e polvilhe o coco ralado por cima.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Asse por 45–50 min. O bolo ficará cremoso por dentro — é assim mesmo!</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">60 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">12 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 30</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R19 – CANJICA ═══════════ -->
+<article class="recipe-card" id="r19">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">19</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo de Canjica</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 70 min</span>
+        <span class="meta-tag">🍽 14 fatias</span>
+        <span class="meta-tag">💰 R$ 32,00</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>200 g de canjica branca cozida e escorrida</li>
+        <li>3 ovos</li>
+        <li>1 xícara (chá) de açúcar</li>
+        <li>1 xícara (chá) de leite de coco</li>
+        <li>100 g de manteiga derretida</li>
+        <li>1 e 1/2 xícara (chá) de farinha de trigo</li>
+        <li>1 colher (sopa) de fermento em pó</li>
+        <li>Canela em pó para polvilhar</li>
+        <li>100 g de coco ralado adoçado</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Cozinhe a canjica de véspera em água com pitada de sal até ficar macia. Escorra bem. Reserve.</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Pré-aqueça o forno a 180 °C. Unte e enfarinhe forma redonda de 22 cm.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Bata os ovos com o açúcar e a manteiga até clarear. Adicione o leite de coco.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Incorpore a farinha e o coco ralado. Misture bem. Por último, adicione o fermento.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Acrescente a canjica cozida à massa e misture delicadamente para não amassar os grãos.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Asse por 50 min. Desenforme e polvilhe canela generosamente.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">70 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">14 fatias</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 32</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+<!-- ═══════════ R20 – VULCÃO ═══════════ -->
+<article class="recipe-card" id="r20">
+  <div class="recipe-header">
+    <div class="recipe-num-badge">20</div>
+    <div class="recipe-title-block">
+      <h2 class="recipe-title">Bolo Vulcão de Doce de Leite</h2>
+      <div class="recipe-meta">
+        <span class="meta-tag">⏱ 30 min</span>
+        <span class="meta-tag">🍽 8 unidades</span>
+        <span class="meta-tag">💰 R$ 8,00/un</span>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <div>
+      <p class="ing-title">🧂 Ingredientes</p>
+      <ul class="ing-list">
+        <li>200 g de manteiga</li>
+        <li>200 g de chocolate branco picado</li>
+        <li>4 ovos + 4 gemas</li>
+        <li>1/2 xícara (chá) de açúcar</li>
+        <li>1/2 xícara (chá) de farinha de trigo</li>
+        <li>8 colheres (sopa) de doce de leite cremoso (1 por ramequin)</li>
+        <li>Manteiga e farinha para untar os ramequins</li>
+      </ul>
+    </div>
+    <div>
+      <p class="prep-title">👩‍🍳 Modo de Preparo</p>
+      <ol class="steps-list">
+        <li class="step"><span class="step-num">1</span><span class="step-text">Unte 8 ramequins com manteiga e farinha. Congele 8 bolas de doce de leite por 1h (para facilitar o recheio).</span></li>
+        <li class="step"><span class="step-num">2</span><span class="step-text">Derreta em banho-maria a manteiga com o chocolate branco. Mexa até liso e deixe amornar.</span></li>
+        <li class="step"><span class="step-num">3</span><span class="step-text">Bata os ovos, as gemas e o açúcar com fouet por 3 minutos até espumar.</span></li>
+        <li class="step"><span class="step-num">4</span><span class="step-text">Incorpore a mistura de chocolate. Adicione a farinha peneirada e misture até desaparecer.</span></li>
+        <li class="step"><span class="step-num">5</span><span class="step-text">Coloque 2 col. sopa de massa em cada ramequim. Adicione 1 bola de doce de leite no centro. Cubra com mais massa.</span></li>
+        <li class="step"><span class="step-num">6</span><span class="step-text">Pré-aqueça o forno a 220 °C. Asse por 10–12 min apenas! A borda deve estar firme e o centro levemente mole. Desenforme imediatamente e sirva.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item"><span class="info-val">30 min</span><div class="info-label">Tempo Total</div></div>
+    <div class="info-item"><span class="info-val">8 unid.</span><div class="info-label">Rendimento</div></div>
+    <div class="info-item"><span class="info-val">R$ 8/un</span><div class="info-label">Preço de Venda</div></div>
+  </div>
+</article>
+
+</div><!-- /recipes-wrapper -->
+
+<!-- FOOTER -->
+<footer>
+  <p style="font-family:'Playfair Display',serif; font-size:1.4rem; color:var(--laranja-cl);">🎂 Bolos Caseiros</p>
+  <p>20 receitas artesanais — do zero, com amor e muito sabor.</p>
+  <p style="margin-top:.8rem; font-size:.75rem; opacity:.5;">© 2025 · Receitas para fazer em casa e vender com sucesso</p>
+</footer>
+
+<a href="#topo" class="back-top" title="Voltar ao topo">↑</a>
+
+<script>
+  // hamburger
+  const hbtn = document.getElementById('hbtn');
+  const nav  = document.getElementById('nav');
+  hbtn.addEventListener('click', () => {
+    hbtn.classList.toggle('open');
+    nav.classList.toggle('open');
+  });
+  // close on link click
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    hbtn.classList.remove('open');
+    nav.classList.remove('open');
+  }));
+</script>
+</body>
+</html>
